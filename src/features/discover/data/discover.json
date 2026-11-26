@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-26T10:00:00+01:00",
+
+  "categories": [
+    { "id": "culture", "parent_id": null, "name": { "sr": "Kultura", "en": "Culture" }, "icon": "library-outline", "color": "#7C3AED", "order": 1 },
+    { "id": "culture-studio", "parent_id": "culture", "name": { "sr": "Atelje", "en": "Studio" }, "order": 1 },
+    { "id": "culture-museum", "parent_id": "culture", "name": { "sr": "Muzej", "en": "Museum" }, "order": 2 },
+    { "id": "culture-gallery", "parent_id": "culture", "name": { "sr": "Galerija", "en": "Gallery" }, "order": 3 },
+
+    { "id": "food", "parent_id": null, "name": { "sr": "Hrana i piće", "en": "Food & drink" }, "icon": "restaurant-outline", "color": "#EA580C", "order": 2 },
+    { "id": "food-cafe", "parent_id": "food", "name": { "sr": "Kafić", "en": "Café" }, "order": 1 },
+    { "id": "food-restaurant", "parent_id": "food", "name": { "sr": "Restoran", "en": "Restaurant" }, "order": 2 },
+
+    { "id": "nature", "parent_id": null, "name": { "sr": "Priroda", "en": "Nature" }, "icon": "leaf-outline", "color": "#16A34A", "order": 3 },
+    { "id": "nature-park", "parent_id": "nature", "name": { "sr": "Park", "en": "Park" }, "order": 1 },
+
+    { "id": "shopping", "parent_id": null, "name": { "sr": "Kupovina", "en": "Shopping" }, "icon": "storefront-outline", "color": "#0284C7", "order": 4 },
+    { "id": "shopping-design", "parent_id": "shopping", "name": { "sr": "Prodavnica dizajna", "en": "Design shop" }, "order": 1 },
+    { "id": "shopping-books", "parent_id": "shopping", "name": { "sr": "Knjižara i čitaonica", "en": "Bookshop & reading room" }, "order": 2 },
+
+    { "id": "nightlife", "parent_id": null, "name": { "sr": "Noćni život", "en": "Nightlife" }, "icon": "musical-notes-outline", "color": "#DB2777", "order": 5 },
+    { "id": "sport", "parent_id": null, "name": { "sr": "Sport", "en": "Sport" }, "icon": "football-outline", "color": "#CA8A04", "order": 6 }
+  ],
+
+  "tags": [
+    { "id": "radionice", "name": { "sr": "radionice", "en": "workshops" } },
+    { "id": "umetnost", "name": { "sr": "umetnost", "en": "art" } },
+    { "id": "za-pocetnike", "name": { "sr": "za početnike", "en": "for beginners" } },
+    { "id": "rucni-rad", "name": { "sr": "ručni rad", "en": "handmade" } },
+    { "id": "pokloni", "name": { "sr": "pokloni", "en": "gifts" } },
+    { "id": "knjige", "name": { "sr": "knjige", "en": "books" } },
+    { "id": "kafa", "name": { "sr": "kafa", "en": "coffee" } },
+    { "id": "tiho-mesto", "name": { "sr": "tiho mesto", "en": "quiet place" } },
+    { "id": "citanje", "name": { "sr": "čitanje", "en": "reading" } },
+    { "id": "besplatno", "name": { "sr": "besplatno", "en": "free" } }
+  ],
+
+  "places": [
+    {
+      "id": "atelje-krug",
+      "name": "Atelje Krug",
+      "category_id": "culture",
+      "subcategory_id": "culture-studio",
+      "tag_ids": ["umetnost", "radionice", "za-pocetnike"],
+      "address": "Njegoševa 38",
+      "area": "Vračar",
+      "city": "Beograd",
+      "latitude": 44.8049,
+      "longitude": 20.4742,
+      "description": {
+        "sr": "Mali prostor za velike ideje. Izložbe, grafika i susreti sa lokalnim autorima.",
+        "en": "A small space for big ideas. Exhibitions, printmaking and meetings with local artists."
+      },
+      "thumbnail": "demo/atelje-thumb",
+      "cover": "demo/atelje-interior",
+      "opening_hours": { "mon": "12:00-20:00", "tue": "12:00-20:00", "wed": "12:00-20:00", "thu": "12:00-20:00", "fri": "12:00-20:00" },
+      "website": null,
+      "followers": 248,
+      "highlights": [
+        { "id": "grafika", "icon": "color-palette-outline", "label": { "sr": "Grafika", "en": "Prints" } },
+        { "id": "prostor", "icon": "library-outline", "label": { "sr": "Prostor", "en": "Space" } },
+        { "id": "radionice", "icon": "brush-outline", "label": { "sr": "Radionice", "en": "Workshops" } }
+      ],
+      "story": [
+        {
+          "image": "demo/atelje-workshop",
+          "caption": { "sr": "GRAFIKA U KRUGU", "en": "PRINTS IN THE CIRCLE" },
+          "title": { "sr": "Od skice do otiska", "en": "From sketch to print" },
+          "text": {
+            "sr": "Subota, 17 h · Isprobaj linorez u maloj grupi. Za prvi otisak dovoljna je radoznalost — materijal je obezbeđen.",
+            "en": "Saturday, 5 pm · Try linocut in a small group. Curiosity is all you need for your first print — materials are provided."
+          }
+        },
+        {
+          "image": "demo/atelje-interior",
+          "caption": { "sr": "PROSTOR", "en": "THE SPACE" },
+          "title": { "sr": "Otvoren atelje", "en": "Open studio" },
+          "text": {
+            "sr": "Svrati radnim danima od 12 do 20 h i pogledaj nove otiske na zidu.",
+            "en": "Drop by on weekdays from 12 to 8 pm and see the new prints on the wall."
+          }
+        },
+        {
+          "image": "demo/atelje-thumb",
+          "caption": { "sr": "RADIONICE", "en": "WORKSHOPS" },
+          "title": { "sr": "Sledećeg meseca", "en": "Next month" },
+          "text": {
+            "sr": "Radionice monotipije i cijanotipije za početnike. Broj mesta je ograničen.",
+            "en": "Monotype and cyanotype workshops for beginners. Places are limited."
+          }
+        }
+      ],
+      "origin": "local",
+      "updated_at": "2026-11-26T10:00:00+01:00",
+      "sync_state": "new"
+    },
+    {
+      "id": "mala-polica",
+      "name": "Mala polica",
+      "category_id": "shopping",
+      "subcategory_id": "shopping-design",
+      "tag_ids": ["rucni-rad", "pokloni"],
+      "address": "Kursulina 16",
+      "area": "Vračar",
+      "city": "Beograd",
+      "latitude": 44.7996,
+      "longitude": 20.4786,
+      "description": {
+        "sr": "Ručno rađene šolje, sveske i male stvari za svaki dan.",
+        "en": "Handmade cups, notebooks and small things for every day."
+      },
+      "thumbnail": "demo/mala-polica",
+      "cover": "demo/mala-polica",
+      "opening_hours": null,
+      "website": null,
+      "followers": 131,
+      "highlights": [{ "id": "novo", "icon": "sparkles-outline", "label": { "sr": "Novo", "en": "New in" } }],
+      "story": [
+        {
+          "image": "demo/mala-polica",
+          "caption": { "sr": "NOVO", "en": "NEW IN" },
+          "title": { "sr": "Male stvari za svaki dan", "en": "Small things for every day" },
+          "text": { "sr": "Stigle su ručno rađene šolje i nove plave sveske.", "en": "Handmade cups and new blue notebooks have arrived." }
+        }
+      ],
+      "origin": "local",
+      "updated_at": "2026-11-26T10:00:00+01:00",
+      "sync_state": "new"
+    },
+    {
+      "id": "list-i-slovo",
+      "name": "List i slovo",
+      "category_id": "shopping",
+      "subcategory_id": "shopping-books",
+      "tag_ids": ["knjige", "kafa", "tiho-mesto"],
+      "address": "Molerova 24",
+      "area": "Vračar",
+      "city": "Beograd",
+      "latitude": 44.7979,
+      "longitude": 20.4771,
+      "description": {
+        "sr": "Knjige, tiha čitaonica i kafa pored prozora.",
+        "en": "Books, a quiet reading room and coffee by the window."
+      },
+      "thumbnail": "demo/list-i-slovo",
+      "cover": "demo/list-i-slovo",
+      "opening_hours": { "mon": "10:00-21:00", "tue": "10:00-21:00", "wed": "10:00-21:00", "thu": "10:00-21:00", "fri": "10:00-21:00", "sat": "10:00-21:00", "sun": "10:00-21:00" },
+      "website": null,
+      "followers": 96,
+      "highlights": [{ "id": "citaonica", "icon": "book-outline", "label": { "sr": "Čitaonica", "en": "Reading room" } }],
+      "story": [
+        {
+          "image": "demo/list-i-slovo",
+          "caption": { "sr": "ČITAONICA", "en": "READING ROOM" },
+          "title": { "sr": "Fotelja te čeka", "en": "A chair is waiting for you" },
+          "text": { "sr": "Čitaonica je otvorena svakog dana do 21 h.", "en": "The reading room is open every day until 9 pm." }
+        }
+      ],
+      "origin": "local",
+      "updated_at": "2026-11-26T10:00:00+01:00",
+      "sync_state": "new"
+    }
+  ],
+
+  "events": [
+    {
+      "id": "linorez-subotom",
+      "place_id": "atelje-krug",
+      "title": { "sr": "Od skice do otiska", "en": "From sketch to print" },
+      "summary": {
+        "sr": "Isprobaj linorez u maloj grupi. Za prvi otisak dovoljna je radoznalost — materijal je obezbeđen.",
+        "en": "Try linocut in a small group. Curiosity is all you need for your first print — materials are provided."
+      },
+      "starts_at": "2026-11-28T17:00:00+01:00",
+      "ends_at": "2026-11-28T19:00:00+01:00",
+      "repeat": "weekly",
+      "repeat_until": null,
+      "category_id": "culture",
+      "subcategory_id": "culture-studio",
+      "tag_ids": ["radionice", "za-pocetnike", "umetnost"],
+      "price": { "sr": "Materijal obezbeđen", "en": "Materials provided" },
+      "link": null,
+      "image": "demo/atelje-workshop",
+      "origin": "local",
+      "updated_at": "2026-11-26T10:00:00+01:00",
+      "sync_state": "new"
+    },
+    {
+      "id": "monotipija-pocetnici",
+      "place_id": "atelje-krug",
+      "title": { "sr": "Radionica monotipije za početnike", "en": "Monotype workshop for beginners" },
+      "summary": {
+        "sr": "Monotipija i cijanotipija za početnike. Broj mesta je ograničen.",
+        "en": "Monotype and cyanotype for beginners. Places are limited."
+      },
+      "starts_at": "2026-12-06T12:00:00+01:00",
+      "ends_at": "2026-12-06T15:00:00+01:00",
+      "repeat": "none",
+      "repeat_until": null,
+      "category_id": "culture",
+      "subcategory_id": "culture-studio",
+      "tag_ids": ["radionice", "za-pocetnike"],
+      "price": null,
+      "link": null,
+      "image": "demo/atelje-thumb",
+      "origin": "local",
+      "updated_at": "2026-11-26T10:00:00+01:00",
+      "sync_state": "new"
+    },
+    {
+      "id": "vecernje-citanje",
+      "place_id": "list-i-slovo",
+      "title": { "sr": "Večernje čitanje", "en": "Evening reading" },
+      "summary": {
+        "sr": "Čitamo kratke priče lokalnih autora.",
+        "en": "We read short stories by local authors."
+      },
+      "starts_at": "2026-11-26T19:00:00+01:00",
+      "ends_at": "2026-11-26T20:30:00+01:00",
+      "repeat": "weekly",
+      "repeat_until": null,
+      "category_id": "culture",
+      "subcategory_id": null,
+      "tag_ids": ["citanje", "knjige", "besplatno"],
+      "price": { "sr": "Besplatno", "en": "Free" },
+      "link": null,
+      "image": "demo/list-i-slovo",
+      "origin": "local",
+      "updated_at": "2026-11-26T10:00:00+01:00",
+      "sync_state": "new"
+    }
+  ],
+
+  "posts": [
+    {
+      "id": "atelje-krug-1",
+      "place_id": "atelje-krug",
+      "published_at": "2026-11-26T08:00:00+01:00",
+      "title": { "sr": "Od skice do otiska", "en": "From sketch to print" },
+      "text": {
+        "sr": "Od skice do otiska. U subotu u 17 h pravimo prve linoreze. Materijal te čeka u ateljeu.",
+        "en": "From sketch to print. On Saturday at 5 pm we make our first linocuts. Materials are waiting for you in the studio."
+      },
+      "image": "demo/atelje-workshop",
+      "likes": 24,
+      "is_example": true
+    },
+    {
+      "id": "mala-polica-1",
+      "place_id": "mala-polica",
+      "published_at": "2026-11-26T06:00:00+01:00",
+      "title": { "sr": "Male stvari za svaki dan", "en": "Small things for every day" },
+      "text": {
+        "sr": "Stigle su ručno rađene šolje i nove plave sveske. Zavirite na našu policu.",
+        "en": "Handmade cups and new blue notebooks have arrived. Have a look at our shelf."
+      },
+      "image": "demo/mala-polica",
+      "likes": 18,
+      "is_example": true
+    },
+    {
+      "id": "list-i-slovo-1",
+      "place_id": "list-i-slovo",
+      "published_at": "2026-11-25T08:00:00+01:00",
+      "title": { "sr": "Večernje čitanje", "en": "Evening reading" },
+      "text": {
+        "sr": "U četvrtak u 19 h čitamo kratke priče lokalnih autora.",
+        "en": "On Thursday at 7 pm we read short stories by local authors."
+      },
+      "image": "demo/list-i-slovo",
+      "likes": 9,
+      "is_example": true
+    }
+  ]
+}
